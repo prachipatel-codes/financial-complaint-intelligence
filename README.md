@@ -3,6 +3,13 @@
 **Dashboard:** https://public.tableau.com/app/profile/prachi.patel4027/viz/FinancialComplaintIntelligence/1_Overview
 **Notebook:** https://www.kaggle.com/code/prachii2616/financial-complaint-intelligence-and-root-cause-an
 
+## Dashboard Preview
+![Executive overview](visuals/1_overview.png)
+![Company performance](visuals/2_companies.png)
+![Root cause](visuals/3_root_cause.png)
+![Geography](visuals/4_geography.png)
+![Recommendations](visuals/5_recommendations.png)
+
 ## Business Problem
 The Financial Services Company would like to know what issues are arising, how quickly do they deal with them and which issues should be investigated more.
 
